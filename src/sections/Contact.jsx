@@ -49,15 +49,14 @@ const EMPTY_FORM = {
 /* A logo (Assets/Logo, ícone bold) gravada no lacre em relevo negativo:
    o mesmo traço duas vezes — um claro deslocado para baixo/direita (a borda
    do sulco que pega luz) e um escuro por cima (o fundo do sulco na sombra).
-   A linha, o anel e a diagonal são um traço só: separados, as pontas
-   retas deixavam "dentes" nas quinas. O cursor tem haste fina e barras
-   mais largas que ela, para continuar lendo como cursor no traço grosso. */
+   Os traços são os de Assets/Logo/dark/icon-bold.svg: barra, anel, diagonal
+   e M num traço só (separados, as pontas retas deixavam "dentes" nas
+   quinas), e o cursor com serifas bem mais largas que a haste. */
 const LOGO_PATHS = [
-  ["M135 100H184C184 119.14 177.463 137.706 165.473 152.624C153.482 167.543 136.756 177.919 118.063 182.035C99.3713 186.151 79.8339 183.76 62.686 175.257C45.5381 166.755 31.808 152.652 23.7688 135.282C15.7296 117.912 13.8634 98.3175 18.4793 79.7424C23.0951 61.1674 33.9161 44.7256 49.1508 33.1393C64.3855 21.5529 83.1202 15.5168 102.253 16.0302C121.386 16.5437 139.77 23.5759 154.362 35.9626L153.5 35.5L100 100", 9],
-  ["M66 143V59L100 100L134 59V143", 9],
-  ["M149 127V74", 7],
-  ["M142 75H156", 7],
-  ["M142 126H156", 7],
+  ["M129 100H184A84 84 0 1 1 153.627 35.346L100 100L71 65.037V143", 10],
+  ["M129 65.037V143", 10],
+  ["M154.5 71V129", 8.5],
+  ["M142.5 71H166.5M142.5 129H166.5", 8],
 ];
 function SealMark() {
   const strokes = (cls, dx, dy) => (
